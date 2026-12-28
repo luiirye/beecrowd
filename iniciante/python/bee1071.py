@@ -1,12 +1,21 @@
-class Soma:
-    def __init__(self):
-        
-        # decração de atributos da classe
-        
-        self.a:int
-        self.b:int
-        
-    def soma(self, a, b) -> int: # Esse método retorna um valor inteiro
-        return a + b
-        
+class Solut:
     
+    x = int(input())
+    y = int(input())
+    soma = 0
+    maior = 0
+    menor = 0
+    
+    # descobrir o maior
+    if x > y:
+        maior = x
+        menor = y
+    else:
+        maior = y
+        menor = x
+        
+    for i in range(menor + 1, maior):
+        if i % 2 == 1:
+            soma += i
+
+    print(soma)
